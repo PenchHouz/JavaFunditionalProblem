@@ -26,7 +26,7 @@ and run through the exercises in this lab on your own device too, if possible.
 There is some [advice on how to do this](https://comp.anu.edu.au/courses/comp1110/help/software/) on the course web site.
 We will have limited capacity to help with basic technical issues surrounding the tools beyond to the first week, so make sure you resolve them now.
 
-We have created a step-by-step [video](https://cs.anu.edu.au/courses/comp1110/help/mp4/lab1.mp4) showing you how to complete this lab in the lab environment.
+There is a step-by-step [video](https://cs.anu.edu.au/courses/comp1110/help/mp4/week1.mp4) showing you how to complete this lab. However, this video is a few years old, and some things in the lab environment will look different.
 
 ## Tasks
 
