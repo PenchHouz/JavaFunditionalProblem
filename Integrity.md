@@ -11,8 +11,8 @@ and I am aware of the relevant
 and understand the consequences of me breaching those rules.
 
 
-Name: <your name>
+Name: Zhiyuan Hou
 
-UID: <your uid>
+UID: u7709316
 
-Date: <yyyy-mm-dd>
+Date: 2023-07-27
