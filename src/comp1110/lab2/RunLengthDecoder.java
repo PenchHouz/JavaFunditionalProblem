@@ -79,6 +79,7 @@ public class RunLengthDecoder {
         for (int outer_index = 0; outer_index < grouped_sequence.length; outer_index++) {
             for (int inner_index = 0; inner_index < grouped_sequence[outer_index].length; inner_index++) {
                 output[output_index] = grouped_sequence[outer_index][inner_index];
+                output_index++;
             }
         }
         return output;
