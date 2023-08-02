@@ -402,37 +402,41 @@ The program should read in from the console an integer which represents the heig
     This was covered in lecture unit [J01](https://cs.anu.edu.au/courses/comp1110/lectures/theme/#J1), in the example IOTest.java.)
     
 **C. Draw the triangle**
-    
-Use the `*` character to draw the resulting triangle. 
-    The first line should have one`*`, the second will have a `*` followed by one space, followed by a `*`, the third will have three spaces, the fourth will have five, etc.
-    The last line will have (height x 2) - 1 `*`'s.
-    For example, for an input of 5, the output should look like the illustration at the bottom of this section (here a "_" is drawn to represent a space character).
 
-**D. Test & debug your program**
-	
-Test your program using the `L2 TriangleTest` test.
-    
-**E. Discuss with someone else**
-   
-Have a look at a friend's code-without testing it first.
-Discuss: what will happen if you run the code with `-1` as the input?
-    
+Use the `*` character to draw the resulting triangle. 
+The first line should have one`*`, the second will have a `*` followed by one space, followed by a `*`, the third will have three spaces, the fourth will have five, etc.
+The last line will have (height x 2) - 1 `*`'s.
+For example, for an input of 5, the output should look like the illustration below (here a "_" is drawn to represent a space character).
+
 ```
 ____*
 ___*_*
 __*___*
 _*_____*
 *********
+
 ```
+
+Note that the last line should end with a newline.
+
+**D. Test & debug your program**
+	
+Test your program using the `L2 TriangleTest` test.
+If your program fails any of the tests, make sure you compare its output carefully with the expected output: the tests require both spaces and newlines to match exactly.
+    
+**E. Discuss with someone else**
+   
+Have a look at a friend's code-without testing it first.
+Discuss: what will happen if you run the code with `-1` as the input?
 
 4. **Commit and push your work**
 
-    Commit your changes locally (select **Git > Commit...** or press `Ctrl+K`).
-    Write a commit message that says: `Done with Lab 2!` and click **Commit**.
+Commit your changes locally (select **Git > Commit...** or press `Ctrl+K`).
+Write a commit message that says: `Done with Lab 2!` and click **Commit**.
 
-    Push your changes, which will allow your tutor to see them (**Git > Push...** or `Ctrl+Shift+K`).
+Push your changes, which will allow your tutor to see them (**Git > Push...** or `Ctrl+Shift+K`).
 
-    Close the associated issue (#11) with a suitable comment.
+Close the associated issue (#11) with a suitable comment.
 
 
 ### 2. Extension Exercises 
