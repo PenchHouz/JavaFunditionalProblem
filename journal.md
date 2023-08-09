@@ -42,7 +42,7 @@ Third, it helps your lecturer understand how the whole class is doing, making hi
 | Week | Going Well? (1-5) | Group OK? (1-5) | What I have done | What I will do | What impedes me |
 |---|:---:|:---:|---|---|---|
 | 1 |5|-|I finish set up all stuff in my computer and homework J01|I will finish other homework|Nothing
-| 2 ||-|||
+| 2 |5|-|I finish all task in lab2 and finish assignment 1|I will finish all homework before lab 2|Nothing
 | 3 ||-|||
 | 4 |||||
 | 5 |||||
