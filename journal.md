@@ -43,7 +43,7 @@ Third, it helps your lecturer understand how the whole class is doing, making hi
 |---|:---:|:---:|---|---|---|
 | 1 |5|-|I finish set up all stuff in my computer and homework J01|I will finish other homework|Nothing
 | 2 |5|-|I finish all task in lab2 and finish assignment 1|I will finish all homework before lab 2|Nothing
-| 3 ||-|||
+| 3 |5|-|I finish all task in lab3 and finish homework O1,L6,O2 and O4|perpare for next week quiz|Nothing
 | 4 |||||
 | 5 |||||
 | 6 |||||
