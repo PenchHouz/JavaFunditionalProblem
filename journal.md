@@ -46,7 +46,7 @@ Third, it helps your lecturer understand how the whole class is doing, making hi
 | 3 |5|-|I finish all task in lab3 and finish homework O1,L6,O2 and O4|perpare for next week quiz|Nothing
 | 4 |||||
 | 5 |5|-|I finish all task in lab5 and finish homework and do our group task for week 5|I will check and do next week's group task|
-| 6 |||||
+| 6 |5|-|I finish all task in lab6|We will done viwer part of our saagin 2 this weekened|
 | 7 |||||
 | 8 |||||
 | 9 |||||
