@@ -1,6 +1,8 @@
 # COMP1110 Week 7 Lab
 
-Before you start, you may wish to take a minute to watch the [intro video](https://cs.anu.edu.au/courses/comp1110/labs/mp4/lab7-intro.mp4) that runs through the goals of this lab.
+Before you start, you may wish to take a minute to watch the:
+- [Intro video](https://cs.anu.edu.au/courses/comp1110/labs/mp4/lab7-intro.mp4) that runs through the goals of this lab
+- [Demo video](https://cs.anu.edu.au/courses/comp1110/labs/mp4/lab7-demo.mp4) that complements the Rabbits and Foxes task
 
 This lab contains material from module [**O5**](https://cs.anu.edu.au/courses/comp1110/lectures/theme/#O5) (Abstract Classes), [**J14**](https://cs.anu.edu.au/courses/comp1110/lectures/theme/#J14) (Collections), and [**X1**](https://cs.anu.edu.au/courses/comp1110/lectures/theme/#X1) (JavaFX).
 
