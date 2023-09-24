@@ -39,6 +39,8 @@ To help you see how this can be done, there are two examples:
 *   The `minOptionSet` method in the [Poll](https://gitlab.cecs.anu.edu.au/comp1110/comp1110-lectures/-/blob/main/src/comp1110/J14/Poll.java) class that
 	we wrote in the lecture on Recursion.
 
+Here is a [demo video](https://cs.anu.edu.au/courses/comp1110/labs/mp4/lab8-boggle-demo.mp4) that provides a detailed explanation of the implementation of word search in the Boggle game.
+
 1. **Handle Simple Cases**
 
     It is a good strategy to identify and deal with simple cases first.  In
