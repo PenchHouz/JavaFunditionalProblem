@@ -73,7 +73,7 @@ If there are only two people in the group, you can adapt the exercise by delegat
     * Click ![show commit options button](../../../assets/intellij-icon-settings.png) **Show Commit Options** and set the author's name to `Alice <u1234567@anu.edu.au>` (replacing "u1234567" with your UID).
     * Write a commit message.
     * Click **Commit and Push**.
-    * You should see a notification dialogue at the bottom of the workspace "Pushed 1 commit to origin/master", which indicates that the push was successful.
+    * You should see a notification dialogue at the bottom of the workspace "Pushed 1 commit to origin/main", which indicates that the push was successful.
 
 3. **Bob** does the following (*without co-ordinating with Cindy*):
 
@@ -100,7 +100,7 @@ If there are only two people in the group, you can adapt the exercise by delegat
 
    **Commit changes and push to group repo**
     * Commit (`Ctrl+K`), set the author to `Cindy <u1234567@anu.edu.au>`, and then choose **Commit and Push...**
-    * You should see a notification dialogue at the bottom of the workspace "Pushed 1 commit to origin/master", which indicates that the push was successful.
+    * You should see a notification dialogue at the bottom of the workspace "Pushed 1 commit to origin/main", which indicates that the push was successful.
 
 5. **Bob** now does the following:
 
@@ -131,10 +131,10 @@ If there are only two people in the group, you can adapt the exercise by delegat
 8. **Everyone** does the following (*at the same time*):
     * Update project (`Ctrl+T`).
     * Look at the **Git** tool window's **Log** tab.
-    * Ensure that you are on the head of the `master` branch (i.e. not on Bob's experimental branch).
+    * Ensure that you are on the head of the `main` branch (i.e. not on Bob's experimental branch).
       The changeset you are on is marked with a yellow tag; if you hover the mouse over the tag it should show the word "HEAD".
       If you followed the steps correctly, Alice and Cindy should have the changeset where Bob did a merge (right before he made the branch).
-      Bob will be on the wrong changeset, so he should switch to the `master` branch: select **Git > Branches...**, then **Local Branches > master**, then **Checkout**.
+      Bob will be on the wrong changeset, so he should switch to the `main` branch: select **Git > Branches...**, then **Local Branches > main**, then **Checkout**.
     * Now (ignoring Bob's experiment), everyone should edit the main method of `Main` and add a line such as `A a = new A();`, changed suitably to reflect the author (i.e. `B` for Bob and `C` for Cindy).
     * Each person should now save and commit (*but don't yet push*) their change.  Remember to set your author name and a commit message.
 

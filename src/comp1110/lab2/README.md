@@ -45,7 +45,7 @@ There will also be a few chances to discuss concepts and compare solutions with 
 
 ### 0. Gitlab: Fork Assignment 1
 
-If you haven't already, fork the [Assignment 1](https://gitlab.cecs.anu.edu.au/comp1110/comp1110-ass1) repository. If you've forgotten how to do this, you can follow the steps from [Lab 1](https://gitlab.cecs.anu.edu.au/comp1110/comp1110-labs/-/tree/master/src/comp1110/lab1#set-up-gitlab). You should still follow the process for pulling upstream commits below to set up the upstream remote.
+If you haven't already, fork the [Assignment 1](https://gitlab.cecs.anu.edu.au/comp1110/comp1110-ass1) repository. If you've forgotten how to do this, you can follow the steps from [Lab 1](https://gitlab.cecs.anu.edu.au/comp1110/comp1110-labs/-/tree/main/src/comp1110/lab1#set-up-gitlab). You should still follow the process for pulling upstream commits below to set up the upstream remote.
 
 ### 1. GitLab: Pull Upstream Commits
 
@@ -53,7 +53,7 @@ Remember that your labs and assignment repos are *forks*; your own version of th
 Once you've forked a repository, your fork is independent, and any changes made to the original repository will not be automatically applied to your fork.
 
 Sometimes you may want to pull changes from the repo from which	you originally forked, and apply those changes to your repo.
-For example, in this class, the master repo may be updated with corrections or improvements, which you need to merge into your forked repository.
+For example, in this class, the main class repo may be updated with corrections or improvements, which you need to merge into your forked repository.
 In this lab exercise you will learn how to do that.
 
 In Git, an [*upstream*](http://stackoverflow.com/questions/2739376/definition-of-downstream-and-upstream) repository is the repository from which a fork originally derived.
@@ -67,12 +67,14 @@ Update your fork of the repo to include these changes using the following steps:
 2. If you have any uncommitted changes, commit them before starting the upstream pull (select **Git > Commit...**).
 3. Select **Git > Manage Remotes...** and then click ![add button](../../../assets/icon-add.png) **Add** to add the comp1110 labs repo as a remote upstream repo (Name: `upstream` URL:`https://gitlab.cecs.anu.edu.au/comp1110/comp1110-labs.git`). 
    Click **OK**.
-5. Select **Git > Pull...** which will bring up a dialog titled "Pull to master". 
-6. There are two drop-down menus which allow you to select the remote repository (e.g. "origin") and the branch to pull from (e.g. "master"). 
+4. Select **Git > Fetch** which refreshes the list of branches available from remote repositories,
+   and most importantly, including `upstream`.
+5. Select **Git > Pull...** which will bring up a dialog titled "Pull to main".
+6. There are two drop-down menus which allow you to select the remote repository (e.g. "origin") and the branch to pull from (e.g. "main").
    Change the remote to `upstream`.
 7. You may not have an up-to-date list of the branches in the upstream repository.
    Update the list of branches by typing `Ctrl+F5`.
-8. Select the `upstream/master` branch, and click **Pull**.
+8. Select the `upstream/main` branch, and click **Pull**.
    Just like in Lab 1, Git should be able to merge the changes automatically.
    If not, you may need to merge, in which case you should consult your tutor if you're unsure what to do.
 10. Bring up the **Git** tool window at the bottom of your IntelliJ workspace, and select **Log**, and notice that you now have new changes in your history.
@@ -400,37 +402,41 @@ The program should read in from the console an integer which represents the heig
     This was covered in lecture unit [J01](https://cs.anu.edu.au/courses/comp1110/lectures/theme/#J1), in the example IOTest.java.)
     
 **C. Draw the triangle**
-    
-Use the `*` character to draw the resulting triangle. 
-    The first line should have one`*`, the second will have a `*` followed by one space, followed by a `*`, the third will have three spaces, the fourth will have five, etc.
-    The last line will have (height x 2) - 1 `*`'s.
-    For example, for an input of 5, the output should look like the illustration at the bottom of this section (here a "_" is drawn to represent a space character).
 
-**D. Test & debug your program**
-	
-Test your program using the `L2 TriangleTest` test.
-    
-**E. Discuss with someone else**
-   
-Have a look at a friend's code-without testing it first.
-Discuss: what will happen if you run the code with `-1` as the input?
-    
+Use the `*` character to draw the resulting triangle. 
+The first line should have one`*`, the second will have a `*` followed by one space, followed by a `*`, the third will have three spaces, the fourth will have five, etc.
+The last line will have (height x 2) - 1 `*`'s.
+For example, for an input of 5, the output should look like the illustration below (here a "_" is drawn to represent a space character).
+
 ```
 ____*
 ___*_*
 __*___*
 _*_____*
 *********
+
 ```
+
+Note that the last line should end with a newline.
+
+**D. Test & debug your program**
+	
+Test your program using the `L2 TriangleTest` test.
+If your program fails any of the tests, make sure you compare its output carefully with the expected output: the tests require both spaces and newlines to match exactly.
+    
+**E. Discuss with someone else**
+   
+Have a look at a friend's code-without testing it first.
+Discuss: what will happen if you run the code with `-1` as the input?
 
 4. **Commit and push your work**
 
-    Commit your changes locally (select **Git > Commit...** or press `Ctrl+K`).
-    Write a commit message that says: `Done with Lab 2!` and click **Commit**.
+Commit your changes locally (select **Git > Commit...** or press `Ctrl+K`).
+Write a commit message that says: `Done with Lab 2!` and click **Commit**.
 
-    Push your changes, which will allow your tutor to see them (**Git > Push...** or `Ctrl+Shift+K`).
+Push your changes, which will allow your tutor to see them (**Git > Push...** or `Ctrl+Shift+K`).
 
-    Close the associated issue (#11) with a suitable comment.
+Close the associated issue (#11) with a suitable comment.
 
 
 ### 2. Extension Exercises 

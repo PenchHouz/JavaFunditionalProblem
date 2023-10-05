@@ -170,13 +170,16 @@ public class World {
 
         /**
          * Move to a neighbouring rabbit and consume it, or move at random.
+         * <p>
          * If there are rabbits in any of the neighbouring locations, choose
          * a random neighbouring location containing a rabbit and move to it,
          * and reduce this fox's hunger by 1 (to a minimum hunger level of 0).
-         * If there are no rabbits in any of the neighbouring locations, choose
-         * to move to a random empty neighbouring location, or stay in the
-         * current location, and increase this fox's hunger by 1 (to a maximum
-         * hunger level of MAX_HUNGER).
+         * <p>
+         * If there are no rabbits in any of the neighbouring locations, move 
+         * to a randomneighbouring empty location (or stay in the current 
+         * location if and only if there are no empty neighbouring locations). 
+         * Then, increase this fox's hunger by 1 (to a maximum hunger level 
+         * of MAX_HUNGER).
          */
         void moveAndEat() {
             // FIXME complete this method
