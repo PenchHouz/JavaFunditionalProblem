@@ -152,7 +152,7 @@ public class World {
          */
         void moveAndEat() {
             if(grass[this.x][this.y]>0){
-                grass[this.x][this.y]= Math.max(0,grass[this.x][this.y]-1);
+                grass[this.x][this.y]= grass[this.x][this.y]-1;
                 this.hunger=Math.max(0,this.hunger-1);
             }else{
                 this.randomMove();
@@ -195,8 +195,10 @@ public class World {
                     int neighbourX = (x + dX + sizeX) % sizeX;
                     int neighbourY = (y + dY + sizeY) % sizeY;
                     if (animals[neighbourX][neighbourY] instanceof Rabbit) {
+                        animals[this.x][this.y]=null;
                         this.x=neighbourX;
                         this.y=neighbourY;
+                        animals[this.x][this.y]=this;
                         a=true;
                         hunger=Math.max(0,hunger-1);
                     }
@@ -213,7 +215,6 @@ public class World {
                 hunger=Math.min(MAX_HUNGER,hunger+1);
             }
         }
-
 
         @Override
         public String toString() {
@@ -320,17 +321,19 @@ public class World {
      */
     public String getCurrentState() {
         StringBuilder Final = new StringBuilder();
-        for(int y = 0 ; y<sizeY;y++){
-            for(int x = 0 ; x<sizeX;x++){
+        for(int x = 0 ; x<sizeX;x++){
+            for(int y = 0 ; y<sizeY;y++){
                 Final.append(grass[x][y]);
-                if(animals[x][y] instanceof Rabbit){
+                if(this.animals[x][y] instanceof Rabbit){
                     Final.append('r');
-                } else if (animals[x][y] instanceof Fox) {
+                    Final.append(animals[x][y].hunger);
+                }else if (this.animals[x][y] instanceof Fox) {
                     Final.append('f');
+                    Final.append(animals[x][y].hunger);
                 }else{
-                    Final.append(' ');
+                    Final.append("  ");
                 }
-                Final.append(animals[x][y]!=null ? animals[x][y].hunger : ' ');
+                //Final.append(animals[x][y]!=null ? animals[x][y].hunger : ' ');
             }
         }
         return Final.toString();
@@ -399,4 +402,6 @@ public class World {
             }
         }
     }
+
+
 }
