@@ -74,7 +74,7 @@ There is a step-by-step [video](https://cs.anu.edu.au/courses/comp1110/help/mp4/
     A list of files inside the directory should be shown at the top, followed by your own copy of this document.  
     If you're in any doubt about which version of the document you're looking at, check the text at top-centre, and you should see your name followed by a ">" and then "comp1110-labs".
     You can also check the URL, which should be something like:
-    `https://gitlab.cecs.anu.edu.au/u1234567/comp1110-labs/tree/master/src/comp1110/lab1`.
+    `https://gitlab.cecs.anu.edu.au/u1234567/comp1110-labs/tree/main/src/comp1110/lab1`.
 
 4. **Find Open Issues**
 
@@ -433,7 +433,7 @@ You should fork and clone the [homework](https://gitlab.cecs.anu.edu.au/comp1110
   
   When you push, you need to push to a target [remote](https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes) repository and target
   [branch](https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell).
-  By default, these will be `origin` and `master` respectively.
+  By default, these will be `origin` and `main` respectively.
   Don't worry too much about remotes and branches for the moment, these will
   be explained as we progress throughout the course.
   For now, remember that pushing (`git push README`) is the act of taking a savepoint and uploading it to the online version of the repo.

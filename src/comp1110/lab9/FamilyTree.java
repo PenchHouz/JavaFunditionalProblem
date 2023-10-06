@@ -29,8 +29,28 @@ public class FamilyTree {
      * <code>targetName</code>, or null if no such individual is found
      */
     public static String getAncestry(Individual ancestor, String targetName) {
+        boolean have = false;
+        StringBuilder s = new StringBuilder();
+        if(targetName.equals(ancestor.name)){
+            return ancestor.name;
+        }if(ancestor.children==null){
+            return null;
+        }
+        for(Individual i : ancestor.children){
+            String gets = getAncestry(i,targetName);
+            if(gets != null){
+                s.append(gets);
+                s.append(" born of ");
+                s.append(ancestor.name);
+                have=true;
+                break;
+            }
+        }
         // FIXME complete this method
-        return "";
+        if(have){
+            return s.toString();
+        }
+        return null;
     }
 
     /**

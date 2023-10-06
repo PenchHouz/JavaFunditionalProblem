@@ -71,11 +71,16 @@ public class CropRotation {
     public static Set<List<Vegetable>> getAllRotations(Set<Vegetable> crops, int seasons) {
         List<Vegetable> used = new ArrayList<>();          // vegetables used so far in a given search
         Set<List<Vegetable>> rotations = new HashSet<>();  // rotations found so far
-
+        for(Vegetable v : crops){
+            used.add(v);
+            List<Vegetable> used2 = new ArrayList<>();
+            used2.add(v);
+            getFixedRotation(crops,seasons,used2,rotations);
+        }
         /* If there are no crops or no seasons or the number of seasons is
            greater than the number of crops, return an empty list. */
 
-        return null;  // FIXME complete this method
+        return rotations;  // FIXME complete this method
     }
 
     /**
@@ -95,6 +100,27 @@ public class CropRotation {
      */
     private static void getFixedRotation(Set<Vegetable> crops, int seasons, List<Vegetable> used,
                                          Set<List<Vegetable>> rotations) {
+        if(used.size()==seasons){
+            rotations.add(used);
+        }else{
+            List<Vegetable> copyused = new ArrayList<>(used);
+            Vegetable last = copyused.get(copyused.size()-1);
+            for(Vegetable v: crops){
+                if(canFollow(last,v)){
+                    if(!copyused.contains(v)){
+                        List<Vegetable> copyused2 = new ArrayList<>(copyused);
+                        copyused2.add(v);
+                        if(copyused2.size()!=seasons){
+                            getFixedRotation(crops,seasons,copyused2,rotations);
+                        }else{
+                            rotations.add(copyused2);
+                            break;
+                        }
+                    }
+                }
+            }
+        }
+
         // FIXME complete this method
 
         /* Note, make sure to deep copy `used` if you add it to `rotations`. Otherwise,
@@ -115,6 +141,34 @@ public class CropRotation {
      * @return true if next can follow first
      */
     private static boolean canFollow(Vegetable first, Vegetable next) {
+        switch (first.group){
+            case FRUITING:
+                switch (next.group){
+                    case LEGUME:
+                        return true;
+                }
+                return false;
+            case BRASSICA:
+                switch (next.group){
+                    case ALLIUM:
+                        return true;
+                }
+                return false;
+            case LEGUME:
+                switch (next.group){
+                    case BRASSICA:
+                        return true;
+                }
+                return false;
+            case ALLIUM:
+                switch (next.group){
+                    case FRUITING:
+                        return true;
+                }
+                return false;
+        }
         return false;  // FIXME complete this method
     }
+
+
 }

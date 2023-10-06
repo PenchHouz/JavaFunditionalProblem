@@ -1,6 +1,8 @@
 package comp1110.lab9;
 
+import java.util.Arrays;
 import java.util.EmptyStackException;
+import java.util.Objects;
 
 /**
  * This class represents a stack, in which elements are added and removed in a
@@ -14,11 +16,23 @@ import java.util.EmptyStackException;
  * java.util.EmptyStackException.
  */
 public class ArrayStack<T> {
+
+    private T[] array;
+    private int size;
+
+
+    public ArrayStack(){
+        this.array = (T[]) new Object[10];
+        this.size=0;
+    }
     /**
      * @return true if the stack is empty
      */
     public boolean isEmpty() {
         // FIXME complete this method
+        if(size==0){
+            return true;
+        }
         return false;
     }
 
@@ -29,6 +43,11 @@ public class ArrayStack<T> {
      * @param value the value to add to this stack
      */
     public void push(T value) {
+        if(size+1 == array.length){
+            array= Arrays.copyOf(array,2*size);
+        }
+        array[size] = value;
+        size+=1;
         // FIXME complete this method
     }
 
@@ -39,8 +58,14 @@ public class ArrayStack<T> {
      * @throws EmptyStackException if the stack is currently empty
      */
     public T pop() {
+        if(isEmpty()){
+            throw new EmptyStackException();
+        }
+        T ele = array[size-1];
+        array[size-1] = null;
+        size-=1;
         // FIXME complete this method
-        return null;
+        return ele;
     }
 
     /**
@@ -51,8 +76,12 @@ public class ArrayStack<T> {
      * @throws EmptyStackException if the stack is currently empty
      */
     public T peek() {
+        if(isEmpty()){
+            throw new EmptyStackException();
+        }
+        T ele = array[size-1];
         // FIXME complete this method
-        return null;
+        return ele;
     }
 
     /**
@@ -64,6 +93,13 @@ public class ArrayStack<T> {
      * @return true if the value is contained in this stack
      */
     public boolean contains(T value) {
+        if (value==null){
+            return false;
+        }for(int i = 0; i<size;i++){
+            if(value.equals(array[i])){
+                return true;
+            }
+        }
         // FIXME complete this method
         return false;
     }
@@ -79,7 +115,17 @@ public class ArrayStack<T> {
      * @return a String representation of this stack
      */
     public String toString() {
+        StringBuilder s = new StringBuilder();
+        boolean start = true;
+        for(int i = 1; i<=size; i++){
+            if(!start){
+                s.append(",");
+            }else{
+                start=false;
+            }
+            s.append(array[size-i]);
+        }
         // FIXME complete this method
-        return null;
+        return s.toString();
     }
 }
