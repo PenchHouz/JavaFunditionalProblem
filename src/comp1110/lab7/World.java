@@ -151,6 +151,13 @@ public class World {
          * maximum hunger level of MAX_HUNGER).
          */
         void moveAndEat() {
+            if(grass[this.x][this.y]>0){
+                grass[this.x][this.y]= Math.max(0,grass[this.x][this.y]-1);
+                this.hunger=Math.max(0,this.hunger-1);
+            }else{
+                this.randomMove();
+                this.hunger=Math.min(MAX_HUNGER,this.hunger+1);
+            }
             // FIXME complete this method
         }
 
@@ -179,8 +186,31 @@ public class World {
          * hunger level of MAX_HUNGER).
          */
         void moveAndEat() {
-            // FIXME complete this method
+            Boolean a = false;
+            for (int dX = -1; dX <= 1; dX++) {
+                for (int dY = -1; dY <= 1; dY++) {
+                    int neighbourX = (x + dX + sizeX) % sizeX;
+                    int neighbourY = (y + dY + sizeY) % sizeY;
+                    if (animals[neighbourX][neighbourY] instanceof Rabbit) {
+                        this.x=neighbourX;
+                        this.y=neighbourY;
+                        a=true;
+                        hunger=Math.max(0,hunger-1);
+                    }
+                    if(a){
+                        break;
+                    }
+                }
+                if(a){
+                    break;
+                }
+            }
+            if(!a){
+                this.randomMove();
+                hunger=Math.min(MAX_HUNGER,hunger+1);
+            }
         }
+
 
         @Override
         public String toString() {
@@ -286,8 +316,21 @@ public class World {
      * @return the string representation of the current state of the world
      */
     public String getCurrentState() {
-        // FIXME 1: complete this method
-        return null;
+        StringBuilder Final = new StringBuilder();
+        for(int y = 0 ; y<sizeY;y++){
+            for(int x = 0 ; x<sizeX;x++){
+                Final.append(grass[x][y]);
+                if(animals[x][y] instanceof Rabbit){
+                    Final.append('r');
+                } else if (animals[x][y] instanceof Fox) {
+                    Final.append('f');
+                }else{
+                    Final.append(' ');
+                }
+                Final.append(animals[x][y]!=null ? animals[x][y].hunger : ' ');
+            }
+        }
+        return Final.toString();
     }
 
     /**
